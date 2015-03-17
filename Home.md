@@ -6,11 +6,11 @@ A dirty hack collection of cli scripts developed to work with rackspace api
 ============
 Features:
 
-+Add file or directory to Rackspace cloud files
-+Extract file to Rackspace cloud files
-+Show all Rackspace link and region
-+Show generated token for whatever reason
-+Show files/directory
++    Add file or directory to Rackspace cloud files
++    Extract file to Rackspace cloud files
++    Show all Rackspace link and region
++    Show generated token for whatever reason
++    Show files/directory
 
 Example Commands
 
