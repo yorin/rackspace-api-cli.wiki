@@ -3,7 +3,6 @@
 A dirty hack collection of cli scripts developed to work with rackspace api
 
 ###rscloudfiles
-============
 Features:
 
 +    Add file or directory to Rackspace cloud files
