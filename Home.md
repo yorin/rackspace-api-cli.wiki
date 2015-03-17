@@ -16,21 +16,21 @@ Example Commands
 
 -PUT -F (content-type) (target file) (destination link)  
 
-(e.g., ./rscloudfile -PUT -F application/x-gzip /home/XXX.tar.gz https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1\/)  
+_(e.g., ./rscloudfile -PUT -F application/x-gzip /home/XXX.tar.gz https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1\/)_  
 
 -GET -F -X (target file) (target link)  
 
-(e.g., ./rscloudfile -F -X XXX.tar.gz https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1\/)  
+_(e.g., ./rscloudfile -F -X XXX.tar.gz https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1\/)  _
 
 -SHOWDRIVE  
 
-(e.g., ./rscloudfile -SHOWDRIVE)  
+_(e.g., ./rscloudfile -SHOWDRIVE)  _
 
 -SHOWTOKEN  
 
-(e.g., ./rscloudfile -SHOWTOKEN)  
+_(e.g., ./rscloudfile -SHOWTOKEN)  _
 
 -SHOW -F -D -X (rackspace api link)  
 
-(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121)  
-(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1)  
+_(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121)  _
+_(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1)  _
