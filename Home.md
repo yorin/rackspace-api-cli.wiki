@@ -19,17 +19,17 @@ _(e.g., ./rscloudfile -PUT -F application/x-gzip /home/XXX.tar.gz https:\/\/rs.c
 
 -GET -F -X (target file) (target link)  
 
-_(e.g., ./rscloudfile -F -X XXX.tar.gz https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1\/)  _
+_(e.g., ./rscloudfile -F -X XXX.tar.gz https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1\/)_  
 
 -SHOWDRIVE  
 
-_(e.g., ./rscloudfile -SHOWDRIVE)  _
+_(e.g., ./rscloudfile -SHOWDRIVE)_  
 
 -SHOWTOKEN  
 
-_(e.g., ./rscloudfile -SHOWTOKEN)  _
+_(e.g., ./rscloudfile -SHOWTOKEN)_  
 
 -SHOW -F -D -X (rackspace api link)  
 
-_(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121)  _
-_(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1)  _
+_(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121)_  
+_(e.g., ./rscloudfile -SHOW -F -D -X https:\/\/rs.clouddrive.com\/v1\/MossoCloudFS_1212121\/Folder1)_  
