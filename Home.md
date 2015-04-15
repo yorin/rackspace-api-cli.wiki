@@ -6,7 +6,7 @@ A dirty hack collection of _bash_ scripts developed to work with rackspace api
 
 ######Note: _Insert your Rackspace USERNAME & APIKEY to .cache/rs.conf_ 
 
-########git: [https://github.com/yorin/rackspace-api-cli.git](https://github.com/yorin/rackspace-api-cli.git)  
+######git: [https://github.com/yorin/rackspace-api-cli.git]_(https://github.com/yorin/rackspace-api-cli.git)_  
 
 ###rscloudfiles
 Features:
