@@ -1,6 +1,6 @@
 ##Welcome to the rackspace-api-cli wiki!
 
-A dirty hack collection of cli scripts developed to work with rackspace api  
+A dirty hack collection of _bash_ scripts developed to work with rackspace api  
 
 ######Disclaimer: _This is unofficial, created without Rackspace's official support._  
 
