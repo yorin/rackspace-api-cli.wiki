@@ -4,7 +4,9 @@ A dirty hack collection of _bash_ scripts developed to work with rackspace api
 
 ######Disclaimer: _This is unofficial, created without Rackspace's official support._  
 
-######Note: _Insert your Rackspace USERNAME & APIKEY to .cache/rs.conf_  
+######Note: _Insert your Rackspace USERNAME & APIKEY to .cache/rs.conf_ 
+
+########git: [https://github.com/yorin/rackspace-api-cli.git](https://github.com/yorin/rackspace-api-cli.git)  
 
 ###rscloudfiles
 Features:
