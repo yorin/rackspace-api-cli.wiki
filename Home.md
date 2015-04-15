@@ -2,9 +2,9 @@
 
 A dirty hack collection of cli scripts developed to work with rackspace api  
 
-####Disclaimer: _This is unofficial, created without Rackspace's official support._  
+######Disclaimer: _This is unofficial, created without Rackspace's official support._  
 
-####Note: _Insert your Rackspace USERNAME & APIKEY to .cache/rs.conf_  
+######Note: _Insert your Rackspace USERNAME & APIKEY to .cache/rs.conf_  
 
 ###rscloudfiles
 Features:
